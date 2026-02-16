@@ -1,8 +1,14 @@
 package main
 
-const usdToEur float64 = 0.92
-const usdToRub float64 = 92.5
+import "fmt"
+
+func tya(a int) int {
+	fmt.Scan(&a)
+	return a
+}
 
 func main() {
-	eurToRub := usdToRub / usdToEur
+	func result(a, USD, EUR int) int {
+
+	}
 }
